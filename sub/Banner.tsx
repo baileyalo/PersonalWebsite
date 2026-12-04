@@ -7,7 +7,7 @@ import Github from '../svg/github';
 import Linkedin from '../svg/linkedin';
 
 const PORTRAIT =
-  'https://blue-late-parrotfish-488.mypinata.cloud/ipfs/bafybeie53kkb5dziuuxsxv43pmnxoyjdgj527ltmrxb4zcbrmr22ue4ira';
+  'https://blue-late-parrotfish-488.mypinata.cloud/ipfs/bafybeiaooa376zivpltk2oy5pyiqatx4jqi2kvckc3gdqk6pnrsql4av4y';
 
 export default function Banner(): JSX.Element {
   const [imgSrc, setImgSrc] = useState(PORTRAIT);
